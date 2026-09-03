@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kavita-ahirwar.vercel.app/sitemap.xml
