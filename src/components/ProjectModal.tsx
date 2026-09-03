@@ -62,7 +62,9 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-soft">
-                    {project.role} · {project.period}
+                    {project.period
+                      ? `${project.role} · ${project.period}`
+                      : project.role}
                   </p>
                   <h3
                     id="project-modal-title"

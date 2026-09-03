@@ -27,20 +27,22 @@ export function ProjectCard({
       }`}
     >
       <div
-        className={`relative overflow-hidden border-b border-line ${
-          large ? 'min-h-[160px] md:min-h-[220px]' : 'min-h-[140px] md:min-h-[160px]'
-        }`}
+        className="relative overflow-hidden border-b border-line"
         style={{
           background: `linear-gradient(145deg, rgba(232,165,75,0.16), transparent 55%), radial-gradient(circle at 80% 20%, ${project.accent}33, transparent 45%), #0d0d0d`,
         }}
       >
         <div className="grid-noise absolute inset-0 opacity-50" />
-        <div className="absolute inset-0 flex flex-col justify-between p-4 sm:p-5 md:p-6">
+        <div className="relative flex flex-col gap-3 p-4 sm:p-5 md:gap-4 md:p-6">
           <div className="flex items-start justify-between gap-3">
             <span className="rounded-full border border-line bg-ink/50 px-2.5 py-1 text-[0.7rem] font-medium text-gold-soft backdrop-blur sm:text-xs">
               {project.role}
             </span>
-            <span className="text-[0.7rem] text-fog sm:text-xs">{project.period}</span>
+            {project.period ? (
+              <span className="text-[0.7rem] text-fog sm:text-xs">
+                {project.period}
+              </span>
+            ) : null}
           </div>
           <div>
             <p className="font-display text-3xl font-semibold tracking-tight text-snow/15 md:text-4xl">

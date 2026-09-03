@@ -21,7 +21,7 @@ export interface Project {
   id: string
   name: string
   role: string
-  period: string
+  period?: string
   featured: boolean
   description: string
   overview: string

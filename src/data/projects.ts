@@ -3,9 +3,8 @@ import type { Project } from '../types'
 export const projects: Project[] = [
   {
     id: 'myticketpartner',
-    name: 'MyTicketPartner (MTP)',
+    name: 'My Ticket Partner (MTP)',
     role: 'Next.js Developer',
-    period: 'Feb 2024 – Present',
     featured: true,
     description:
       'SEO-optimized event ticketing platform built using Next.js with server-side rendering, static generation, dynamic routing, authentication, REST API integration, event management, payment processing and ticket validation workflows.',
@@ -65,7 +64,6 @@ export const projects: Project[] = [
     id: 'tarlen',
     name: 'Tarlen Car Share',
     role: 'React / Next.js / Angular / Ionic',
-    period: 'May 2023 – December 2024',
     featured: true,
     description:
       'Hybrid car rental platform where hosts can list vehicles and guests can search, book and manage trips across web and mobile applications.',
@@ -120,7 +118,6 @@ export const projects: Project[] = [
     id: 'ccm',
     name: 'Chronic Care Management (CCM)',
     role: 'Angular Developer',
-    period: 'January 2023 – April 2023',
     featured: false,
     description:
       'Healthcare domain product focused on oversight, education, and continuous monitoring for patients managing long-term medical conditions.',
@@ -161,7 +158,6 @@ export const projects: Project[] = [
     id: 'drink-the-drink',
     name: 'Drink The Drink',
     role: 'Junior Angular Developer',
-    period: 'Oct 2023 – January 2024',
     featured: false,
     description:
       'Angular-based event booking and gathering application with a responsive UI for listing events, inviting friends, and enabling others to join.',
