@@ -15,7 +15,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Projects"
           title="Featured work that reflects production frontend craft."
-          description="Selected projects spanning event platforms, hybrid applications, healthcare workflows, and Angular SPAs."
+          description="Selected projects spanning event platforms, hybrid applications, healthcare claims, chronic care, and Angular SPAs."
           titleId="projects-heading"
         />
       </ScrollReveal>

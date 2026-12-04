@@ -94,12 +94,24 @@ export function ProjectCard({
               Visit Live Project
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Button>
-          ) : (
+          ) : null}
+          {project.appUrl ? (
+            <Button
+              href={project.appUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              variant="secondary"
+            >
+              Ionic App
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </Button>
+          ) : null}
+          {!project.liveUrl && !project.appUrl ? (
             <span className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2.5 text-sm text-fog">
               <Lock className="h-4 w-4" aria-hidden="true" />
               Private / Client Project
             </span>
-          )}
+          ) : null}
           <Button variant="secondary" onClick={() => onOpen(project)}>
             <Eye className="h-4 w-4" aria-hidden="true" />
             View Details

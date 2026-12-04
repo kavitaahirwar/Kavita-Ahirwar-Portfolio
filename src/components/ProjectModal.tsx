@@ -157,7 +157,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               </div>
             </div>
 
-            <div className="shrink-0 border-t border-line bg-ink-soft/80 px-5 py-4 sm:px-8">
+            <div className="flex shrink-0 flex-wrap gap-2.5 border-t border-line bg-ink-soft/80 px-5 py-4 sm:px-8">
               {project.liveUrl ? (
                 <Button
                   href={project.liveUrl}
@@ -169,12 +169,25 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                   Visit Live Project
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </Button>
-              ) : (
+              ) : null}
+              {project.appUrl ? (
+                <Button
+                  href={project.appUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="secondary"
+                  className="w-full sm:w-auto"
+                >
+                  Ionic App
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Button>
+              ) : null}
+              {!project.liveUrl && !project.appUrl ? (
                 <span className="inline-flex items-center gap-2 text-sm text-fog">
                   <Lock className="h-4 w-4" aria-hidden="true" />
                   Private / Client Project
                 </span>
-              )}
+              ) : null}
             </div>
           </motion.div>
         </motion.div>

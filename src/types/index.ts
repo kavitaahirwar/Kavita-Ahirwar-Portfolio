@@ -32,6 +32,7 @@ export interface Project {
   challenges: string[]
   solutions: string[]
   liveUrl?: string
+  appUrl?: string
   isPrivate?: boolean
   accent: string
   visualLabel: string

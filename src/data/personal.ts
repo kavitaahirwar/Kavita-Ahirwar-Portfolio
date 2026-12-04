@@ -20,7 +20,7 @@ export const personal = {
     { label: 'Micro-Frontend', value: 'Architecture' },
   ],
   highlightTech: ['React', 'Next.js', 'Angular', 'TypeScript'],
-  resumePath: '/Kavita_Frontend_Engineer_Resume.pdf',
+  resumePath: '/Kavita_Ahirwar_FE_Resume.pdf',
   seo: {
     title: 'Kavita Ahirwar | Frontend Developer | React.js | Next.js | Angular',
     description:
