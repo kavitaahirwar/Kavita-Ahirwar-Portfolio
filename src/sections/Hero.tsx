@@ -27,7 +27,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
           >
-            Available for frontend opportunities
+            Available for frontend and full stack opportunities
           </motion.p>
 
           <motion.h1

@@ -27,7 +27,7 @@ export function Contact() {
         <SectionHeading
           eyebrow="Contact"
           title="Let's Build Something Great"
-          description="I'm open to frontend development opportunities where I can contribute to building scalable, performant and user-focused web applications."
+          description="I'm open to frontend and full stack opportunities where I can contribute to building scalable, performant and user-focused web applications."
           titleId="contact-heading"
         />
       </ScrollReveal>

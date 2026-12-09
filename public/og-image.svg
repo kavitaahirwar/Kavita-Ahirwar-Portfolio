@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Kavita Ahirwar Frontend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Kavita Ahirwar Full Stack and Frontend Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#050505"/>
@@ -12,6 +12,6 @@
   <rect width="1200" height="630" fill="url(#bg)"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
   <text x="80" y="250" font-family="Syne, Arial, sans-serif" font-size="72" font-weight="700" fill="#F7F4EF">Kavita Ahirwar</text>
-  <text x="80" y="330" font-family="Manrope, Arial, sans-serif" font-size="34" fill="#E8A54B">Frontend Developer</text>
+  <text x="80" y="330" font-family="Manrope, Arial, sans-serif" font-size="34" fill="#E8A54B">Full Stack &amp; Frontend Developer</text>
   <text x="80" y="390" font-family="Manrope, Arial, sans-serif" font-size="28" fill="#A8A29E">React.js · Next.js · Angular · TypeScript</text>
 </svg>

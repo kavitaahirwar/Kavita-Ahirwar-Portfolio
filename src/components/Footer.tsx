@@ -13,7 +13,7 @@ export function Footer() {
             {personal.name}
           </p>
           <p className="mt-1 text-sm text-fog">
-            Frontend Developer · React.js · Next.js · Angular
+            Full Stack & Frontend Developer · React.js · Next.js · Angular
           </p>
         </div>
 

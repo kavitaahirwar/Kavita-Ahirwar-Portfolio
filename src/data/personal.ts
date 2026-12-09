@@ -2,13 +2,13 @@ import type { ContactInfo, NavLink } from '../types'
 
 export const personal = {
   name: 'Kavita Ahirwar',
-  title: 'Frontend Developer',
-  subtitle: 'Frontend Developer | React.js | Next.js | Angular',
+  title: 'Full Stack & Frontend Developer',
+  subtitle: 'Full Stack & Frontend Developer | React.js | Next.js | Angular',
   experienceLabel: 'around 4 years',
   heroDescription:
-    'Frontend Developer with around 4 years of experience building scalable, high-performance web applications using React.js, Next.js, Angular, TypeScript, and modern frontend technologies.',
+    'Full Stack and Frontend Developer with around 4 years of experience building scalable, high-performance web applications using React.js, Next.js, Angular, TypeScript, and modern frontend technologies.',
   about: [
-    'I am a Frontend Developer with around 4 years of professional experience building scalable and high-performance web applications using React.js, Next.js, Angular, TypeScript, and modern frontend technologies.',
+    'I am a Full Stack and Frontend Developer with around 4 years of professional experience building scalable and high-performance web applications using React.js, Next.js, Angular, TypeScript, and modern frontend technologies.',
     'I specialize in reusable component architecture, state management, REST API integration, authentication, Micro-Frontend architecture, performance optimization, and responsive UI development.',
     'I have worked closely with designers, backend engineers, QA teams, and product stakeholders in Agile/Scrum environments to deliver production-ready applications.',
   ],
@@ -22,9 +22,9 @@ export const personal = {
   highlightTech: ['React', 'Next.js', 'Angular', 'TypeScript'],
   resumePath: '/Kavita_Ahirwar_FE_Resume.pdf',
   seo: {
-    title: 'Kavita Ahirwar | Frontend Developer | React.js | Next.js | Angular',
+    title: 'Kavita Ahirwar | Full Stack & Frontend Developer | React.js | Next.js | Angular',
     description:
-      'Kavita Ahirwar is a Frontend Developer with around 4 years of experience specializing in React.js, Next.js, Angular, TypeScript and scalable web applications.',
+      'Kavita Ahirwar is a Full Stack and Frontend Developer with around 4 years of experience specializing in React.js, Next.js, Angular, TypeScript and scalable web applications.',
     siteUrl: 'https://kavita-ahirwar.vercel.app',
   },
 }
